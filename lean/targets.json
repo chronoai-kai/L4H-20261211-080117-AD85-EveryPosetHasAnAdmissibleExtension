@@ -24,6 +24,30 @@
           "value": "这说明问题并不在于是否存在 ω-链可划分扩张，而仅在于“最小性”。\n\n取该偏序集与自然数集的乘积，配以字典序：一个有序对位于另一个之下，当且仅当其第一个坐标严格更小，或两者第一个坐标相同且其第二个坐标不超过另一个的第二个坐标。各点上的纤维是划分它的 ω-链，而把每个点映到以该点为第一个坐标、第二个坐标为零的有序对是序嵌入。该构造在文中后续被再次使用。"
         }
       },
+      "review": {
+        "boundary_cases": "Empty $P$ included: the empty partition works (the note says so).",
+        "correspondence": {
+          "conclusion": "There is an admissible $Q$ with $P\\hookrightarrow Q$.",
+          "correspondence": "The statement `∀ P, ∃ Q (PartialOrder Q), OmegaAdmissible Q ∧ Nonempty (P ↪o Q)` is verbatim the proposition 'every poset has an admissible extension'. Empty P is covered by the empty partition, as the note remarks. The definitions are identical to those in c2.",
+          "definitions": "$\\omega$-chain: subset with inherited order isomorphic to $(\\mathbb N,\\le)$; admissible: has a partition into $\\omega$-chains; extension: poset $Q$ with an order embedding $P\\hookrightarrow Q$.",
+          "hypotheses": "None.",
+          "reviewer": "site-review-0_oJyGLRi8shI5a-8qXvMNNxgzuwmsTYh2YvH4Miyj8",
+          "scope": "Original curated target direct-8df3304e655361108f71b7d9 / written-result only. Source classification and authors retained. No formal proof or new authorship is asserted.",
+          "source_statement": "For every poset $P$ there exist a poset $Q$ that has a partition into $\\omega$-chains (subsets whose inherited order is isomorphic to $(\\mathbb N,\\le)$) and an order embedding $P\\hookrightarrow Q$. The empty poset is included."
+        },
+        "dependencies": "Lexicographic order on $P\\times\\mathbb N$.",
+        "domains": "$P$ any poset; $Q$ a poset.",
+        "evidence": {
+          "audit_sha256": "1128f4b120aed3f00a80f58dfca9b80af6e0018286e1ca2845eb5618c7ef3618",
+          "owner_pull_request": 1,
+          "proposal_sha256": "7d8f6fafded2c56723475a7d4720d9916cca4d62aaa9d3180267f326e686cce1"
+        },
+        "nonvacuity": "Unconditional existence statement over all posets.",
+        "preparer": "site-publication-4e66c4d469fc7e2723bd6ec23622aa1c63c8dc12",
+        "reviewer": "site-review-0_oJyGLRi8shI5a-8qXvMNNxgzuwmsTYh2YvH4Miyj8",
+        "source_sha256": "84364b21c478d84c7cd33c72a5fd480ce357630e8de14287047f9784f117e9b8",
+        "target_digest": "9f1b10cbd650ac34971ac9e47d0541f277173c7cd17335c320e976f7d9f62cc7"
+      },
       "source": {
         "authors": [
           "Haobo Ma",
@@ -35,7 +59,7 @@
         "revision": "4e66c4d469fc7e2723bd6ec23622aa1c63c8dc12",
         "sha256": "84364b21c478d84c7cd33c72a5fd480ce357630e8de14287047f9784f117e9b8"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "9f1b10cbd650ac34971ac9e47d0541f277173c7cd17335c320e976f7d9f62cc7"
     }
   }
