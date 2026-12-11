@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-080117-AD85-EveryPosetHasAnAdmissibleExtension",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "reading": {
+        "en": {
+          "statement": "For every poset $P$ there exist a poset $Q$ that has a partition into $\\omega$-chains (subsets whose inherited order is isomorphic to $(\\mathbb N,\\le)$) and an order embedding $P\\hookrightarrow Q$. The empty poset is included.",
+          "title": "Every poset has an admissible extension",
+          "value": "It shows that existence of an omega-chain-partitionable extension is not the issue in the question; only leastness fails.\n\nTake the product of the poset with the natural numbers under the lexicographic order: one pair lies below another if and only if its first coordinate is strictly smaller, or the first coordinates agree and its second coordinate is at most the other one. The fibers over single points of the poset are omega-chains partitioning it, and sending each point to its pair with second coordinate zero is an order embedding. This construction is reused later in the note."
+        },
+        "zh": {
+          "statement": "对任意偏序集 $P$，存在偏序集 $Q$，使得 $Q$ 可划分为 $\\omega$-链（继承序同构于 $(\\mathbb N,\\le)$ 的子集），且存在序嵌入 $P\\hookrightarrow Q$。空偏序集也包括在内。",
+          "title": "每个偏序集都有可容许扩张",
+          "value": "这说明问题并不在于是否存在 ω-链可划分扩张，而仅在于“最小性”。\n\n取该偏序集与自然数集的乘积，配以字典序：一个有序对位于另一个之下，当且仅当其第一个坐标严格更小，或两者第一个坐标相同且其第二个坐标不超过另一个的第二个坐标。各点上的纤维是划分它的 ω-链，而把每个点映到以该点为第一个坐标、第二个坐标为零的有序对是序嵌入。该构造在文中后续被再次使用。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Haobo Ma",
+          "Wenlin Zhang"
+        ],
+        "locator": "Manuscript lines 122",
+        "path": "README.md",
+        "prior_credit": "Proved by Haobo Ma and Wenlin Zhang in this note.",
+        "revision": "4e66c4d469fc7e2723bd6ec23622aa1c63c8dc12",
+        "sha256": "84364b21c478d84c7cd33c72a5fd480ce357630e8de14287047f9784f117e9b8"
+      },
+      "state": "preparing",
+      "target_digest": "9f1b10cbd650ac34971ac9e47d0541f277173c7cd17335c320e976f7d9f62cc7"
+    }
+  }
 }
